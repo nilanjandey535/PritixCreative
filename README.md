@@ -4,7 +4,7 @@ A high-end, cinematic brand storytelling and video production agency portfolio w
 
 ---
 
-## ✨ Features
+## Features
 
 - **Cinematic Apple-Style Hero**: Smooth dynamic animations featuring rotating discipline labels, interactive progress tracks, and a custom mouse tilt parallex background.
 - **Our Work Bento Grid**: Premium category layout showing brand marketing, events, drone footage, and photography with interactive modular detail filters.
@@ -15,7 +15,7 @@ A high-end, cinematic brand storytelling and video production agency portfolio w
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Framework**: [React 19](https://react.dev/) + [Vite](https://vite.dev/)
 - **Styling**: [TailwindCSS v4](https://tailwindcss.com/)
@@ -25,7 +25,7 @@ A high-end, cinematic brand storytelling and video production agency portfolio w
 
 ---
 
-## ⚙️ Environment Configuration
+## Environment Configuration
 
 The contact page uses EmailJS to handle submissions. To initialize this, copy the template variables below into a `.env` file at the root of the project:
 
@@ -38,7 +38,7 @@ VITE_EMAILJS_PUBLIC_KEY=your_public_key_here
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### 1. Installation
 Clone the repository, navigate into the project directory, and install the package dependencies:
